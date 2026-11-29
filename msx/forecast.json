@@ -12,7 +12,7 @@
     {
       "icon": "ac-unit",
       "title": "Сегодня, 29 ноя · −2° / −13°",
-      "titleFooter": "Небольшой снег · осадки 35%"
+      "titleFooter": "Небольшой снег · осадки 92%"
     },
     {
       "icon": "blur-on",
@@ -27,17 +27,17 @@
     {
       "icon": "blur-on",
       "title": "Ср, 2 дек · −11° / −22°",
+      "titleFooter": "Туман · осадки 0%"
+    },
+    {
+      "icon": "blur-on",
+      "title": "Чт, 3 дек · −10° / −18°",
       "titleFooter": "Туман · осадки 2%"
     },
     {
       "icon": "blur-on",
-      "title": "Чт, 3 дек · −11° / −18°",
-      "titleFooter": "Туман · осадки 4%"
-    },
-    {
-      "icon": "blur-on",
       "title": "Пт, 4 дек · −14° / −19°",
-      "titleFooter": "Туман · осадки 6%"
+      "titleFooter": "Туман · осадки 8%"
     },
     {
       "icon": "cloud",
