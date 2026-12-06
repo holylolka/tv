@@ -8,13 +8,13 @@
           "type": "space",
           "layout": "0,0,8,2",
           "headline": "{txt:msx-white:Привет!}",
-          "text": "Воскресенье, 6 дек{br}",
+          "text": "Понедельник, 7 дек{br}",
           "live": {
             "type": "schedule",
             "from": 0,
             "to": 9999999999999,
             "running": {
-              "text": "Воскресенье, 6 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
+              "text": "Понедельник, 7 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
             }
           }
         },
@@ -22,36 +22,36 @@
           "type": "space",
           "layout": "8,0,4,3",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:cloud} Иркутск",
-          "text": "{txt:msx-white:−19°} Пасмурно{br}Ощущается как −25°{br}Ветер 3 м/с · Влажность 74%{br}{br}{txt:msx-white-soft:Обновлено 18:15}"
+          "headline": "{ico:msx-white:brightness-3} Иркутск",
+          "text": "{txt:msx-white:−24°} Ясно{br}Ощущается как −28°{br}Ветер 0 м/с · Влажность 88%{br}{br}{txt:msx-white-soft:Обновлено 03:00}"
         },
         {
           "type": "space",
           "layout": "0,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:cloud} Сегодня",
-          "text": "−19° / −26°"
+          "headline": "{ico:msx-white:blur-on} Сегодня",
+          "text": "−18° / −28°"
         },
         {
           "type": "space",
           "layout": "2,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:blur-on} Завтра",
-          "text": "−19° / −28°"
+          "headline": "{ico:msx-white:cloud} Завтра",
+          "text": "−11° / −23°"
         },
         {
           "type": "space",
           "layout": "4,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:cloud} Вт",
-          "text": "−11° / −24°"
+          "headline": "{ico:msx-white:cloud} Ср",
+          "text": "−9° / −19°"
         },
         {
           "type": "space",
           "layout": "6,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:cloud} Ср",
-          "text": "−8° / −18°"
+          "headline": "{ico:msx-white:blur-on} Чт",
+          "text": "−13° / −20°"
         },
         {
           "type": "default",
