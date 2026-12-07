@@ -10,39 +10,39 @@
   },
   "items": [
     {
-      "icon": "blur-on",
+      "icon": "cloud",
       "title": "Сегодня, 7 дек · −18° / −28°",
-      "titleFooter": "Туман · осадки 0%"
-    },
-    {
-      "icon": "cloud",
-      "title": "Завтра, 8 дек · −11° / −23°",
-      "titleFooter": "Пасмурно · осадки 2%"
-    },
-    {
-      "icon": "cloud",
-      "title": "Ср, 9 дек · −9° / −19°",
       "titleFooter": "Пасмурно · осадки 2%"
     },
     {
       "icon": "blur-on",
-      "title": "Чт, 10 дек · −13° / −20°",
-      "titleFooter": "Туман · осадки 2%"
-    },
-    {
-      "icon": "blur-on",
-      "title": "Пт, 11 дек · −12° / −19°",
-      "titleFooter": "Туман · осадки 2%"
-    },
-    {
-      "icon": "blur-on",
-      "title": "Сб, 12 дек · −15° / −22°",
-      "titleFooter": "Туман · осадки 2%"
-    },
-    {
-      "icon": "blur-on",
-      "title": "Вс, 13 дек · −9° / −22°",
+      "title": "Завтра, 8 дек · −12° / −23°",
       "titleFooter": "Туман · осадки 0%"
+    },
+    {
+      "icon": "cloud",
+      "title": "Ср, 9 дек · −10° / −21°",
+      "titleFooter": "Пасмурно · осадки 4%"
+    },
+    {
+      "icon": "blur-on",
+      "title": "Чт, 10 дек · −12° / −19°",
+      "titleFooter": "Туман · осадки 2%"
+    },
+    {
+      "icon": "blur-on",
+      "title": "Пт, 11 дек · −12° / −20°",
+      "titleFooter": "Туман · осадки 4%"
+    },
+    {
+      "icon": "blur-on",
+      "title": "Сб, 12 дек · −15° / −25°",
+      "titleFooter": "Туман · осадки 6%"
+    },
+    {
+      "icon": "cloud",
+      "title": "Вс, 13 дек · −7° / −25°",
+      "titleFooter": "Пасмурно · осадки 0%"
     }
   ]
 }
