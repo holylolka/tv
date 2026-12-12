@@ -8,13 +8,13 @@
           "type": "space",
           "layout": "0,0,8,2",
           "headline": "{txt:msx-white:Привет!}",
-          "text": "Пятница, 11 дек{br}",
+          "text": "Суббота, 12 дек{br}",
           "live": {
             "type": "schedule",
             "from": 0,
             "to": 9999999999999,
             "running": {
-              "text": "Пятница, 11 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
+              "text": "Суббота, 12 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
             }
           }
         },
@@ -22,36 +22,36 @@
           "type": "space",
           "layout": "8,0,4,3",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:filter-drama} Иркутск",
-          "text": "{txt:msx-white:−16°} Переменная облачность{br}Ощущается как −21°{br}Ветер 1 м/с · Влажность 84%{br}{br}{txt:msx-white-soft:Обновлено 17:00}"
+          "headline": "{ico:msx-white:cloud} Иркутск",
+          "text": "{txt:msx-white:−22°} Пасмурно{br}Ощущается как −26°{br}Ветер 0 м/с · Влажность 76%{br}{br}{txt:msx-white-soft:Обновлено 11:15}"
         },
         {
           "type": "space",
           "layout": "0,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:ac-unit} Сегодня",
-          "text": "−12° / −19°"
+          "headline": "{ico:msx-white:blur-on} Сегодня",
+          "text": "−16° / −24°"
         },
         {
           "type": "space",
           "layout": "2,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:blur-on} Завтра",
-          "text": "−15° / −22°"
+          "headline": "{ico:msx-white:filter-drama} Завтра",
+          "text": "−7° / −16°"
         },
         {
           "type": "space",
           "layout": "4,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:filter-drama} Вс",
-          "text": "−7° / −15°"
+          "headline": "{ico:msx-white:blur-on} Пн",
+          "text": "−7° / −20°"
         },
         {
           "type": "space",
           "layout": "6,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:blur-on} Пн",
-          "text": "−6° / −20°"
+          "headline": "{ico:msx-white:ac-unit} Вт",
+          "text": "−15° / −20°"
         },
         {
           "type": "default",
