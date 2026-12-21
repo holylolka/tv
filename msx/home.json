@@ -22,8 +22,8 @@
           "type": "space",
           "layout": "8,0,4,3",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:brightness-3} Иркутск",
-          "text": "{txt:msx-white:−21°} Ясно{br}Ощущается как −25°{br}Ветер 1 м/с · Влажность 81%{br}{br}{txt:msx-white-soft:Обновлено 06:15}"
+          "headline": "{ico:msx-white:wb-sunny} Иркутск",
+          "text": "{txt:msx-white:−22°} Ясно{br}Ощущается как −26°{br}Ветер 0 м/с · Влажность 90%{br}{br}{txt:msx-white-soft:Обновлено 09:45}"
         },
         {
           "type": "space",
