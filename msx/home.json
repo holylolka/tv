@@ -22,8 +22,8 @@
           "type": "space",
           "layout": "8,0,4,3",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:ac-unit} Иркутск",
-          "text": "{txt:msx-white:−13°} Небольшой снег{br}Ощущается как −18°{br}Ветер 3 м/с · Влажность 83%{br}{br}{txt:msx-white-soft:Обновлено 00:30}"
+          "headline": "{ico:msx-white:filter-drama} Иркутск",
+          "text": "{txt:msx-white:−16°} Переменная облачность{br}Ощущается как −22°{br}Ветер 4 м/с · Влажность 77%{br}{br}{txt:msx-white-soft:Обновлено 05:45}"
         },
         {
           "type": "space",
