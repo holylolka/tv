@@ -23,7 +23,7 @@
           "layout": "8,0,4,3",
           "color": "msx-glass",
           "headline": "{ico:msx-white:cloud} Иркутск",
-          "text": "{txt:msx-white:−31°} Пасмурно{br}Ощущается как −35°{br}Ветер 1 м/с · Влажность 79%{br}{br}{txt:msx-white-soft:Обновлено 07:15}"
+          "text": "{txt:msx-white:−19°} Пасмурно{br}Ощущается как −23°{br}Ветер 1 м/с · Влажность 64%{br}{br}{txt:msx-white-soft:Обновлено 13:45}"
         },
         {
           "type": "space",
@@ -37,7 +37,7 @@
           "layout": "2,2,2,1",
           "color": "msx-glass",
           "headline": "{ico:msx-white:ac-unit} Завтра",
-          "text": "−7° / −20°"
+          "text": "−7° / −21°"
         },
         {
           "type": "space",
@@ -50,8 +50,8 @@
           "type": "space",
           "layout": "6,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:cloud} Пн",
-          "text": "−14° / −22°"
+          "headline": "{ico:msx-white:blur-on} Пн",
+          "text": "−11° / −20°"
         },
         {
           "type": "default",
