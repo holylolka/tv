@@ -8,13 +8,13 @@
           "type": "space",
           "layout": "0,0,8,2",
           "headline": "{txt:msx-white:Привет!}",
-          "text": "Понедельник, 28 дек{br}",
+          "text": "Вторник, 29 дек{br}",
           "live": {
             "type": "schedule",
             "from": 0,
             "to": 9999999999999,
             "running": {
-              "text": "Понедельник, 28 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
+              "text": "Вторник, 29 дек{br}{ico:msx-white:schedule} {now:time:hh:mm}"
             }
           }
         },
@@ -23,35 +23,35 @@
           "layout": "8,0,4,3",
           "color": "msx-glass",
           "headline": "{ico:msx-white:cloud} Иркутск",
-          "text": "{txt:msx-white:−9°} Пасмурно{br}Ощущается как −14°{br}Ветер 2 м/с · Влажность 68%{br}{br}{txt:msx-white-soft:Обновлено 15:45}"
+          "text": "{txt:msx-white:−14°} Пасмурно{br}Ощущается как −18°{br}Ветер 2 м/с · Влажность 78%{br}{br}{txt:msx-white-soft:Обновлено 02:45}"
         },
         {
           "type": "space",
           "layout": "0,2,2,1",
           "color": "msx-glass",
           "headline": "{ico:msx-white:ac-unit} Сегодня",
-          "text": "−8° / −15°"
+          "text": "−6° / −17°"
         },
         {
           "type": "space",
           "layout": "2,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:ac-unit} Завтра",
-          "text": "−7° / −17°"
+          "headline": "{ico:msx-white:wb-sunny} Завтра",
+          "text": "−14° / −34°"
         },
         {
           "type": "space",
           "layout": "4,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:wb-sunny} Ср",
+          "headline": "{ico:msx-white:ac-unit} Чт",
           "text": "−14° / −34°"
         },
         {
           "type": "space",
           "layout": "6,2,2,1",
           "color": "msx-glass",
-          "headline": "{ico:msx-white:ac-unit} Чт",
-          "text": "−15° / −33°"
+          "headline": "{ico:msx-white:ac-unit} Пт",
+          "text": "−7° / −14°"
         },
         {
           "type": "default",
